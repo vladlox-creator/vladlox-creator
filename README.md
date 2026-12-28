@@ -13,6 +13,11 @@ I'm a Software Engineering student based in Belgrade, Serbia. I speak English an
 - **[Rotabee](https://github.com/vladlox-creator/rotabee)** (Next.js): plans staff shifts and warns about overtime and gaps. [Try it](https://rotabee.vis-gemina.com/try)
 - **[Torque & Thunder](https://github.com/vladlox-creator/torque-thunder)** (JavaScript): a garage website with online booking. [Open the site](https://vladlox-creator.github.io/torque-thunder/)
 
-Rotabee and Torque & Thunder are demos for made-up businesses. All four projects have automatic tests.
+Rotabee and Torque & Thunder are demos for made-up businesses.
 
-I build with AI assistance, and I check a site's rules before I collect data from it.
+## How I work
+
+- **Small steps:** you see progress early and often
+- **Tested:** all four projects above have automatic tests
+- **Careful with data:** I check a site's rules before I collect anything from it
+- **Open about AI:** I build with AI assistance
