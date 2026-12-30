@@ -1,6 +1,6 @@
-<picture><img src="assets/header.svg" width="100%" alt="Vladislav, software developer. Web apps, automation, data and integrations"></picture>
+<picture><img src="assets/header.svg" width="100%" alt="Software that saves people time. Web apps, automation, data and integrations"></picture>
 
-I build software that saves people time: web apps, automation, data tools, and integrations that connect your apps. I work mostly with Python and TypeScript, and I pick up new tools when a project needs them.
+I'm a software developer. I work mostly with Python and TypeScript, and I pick up new tools when a project needs them.
 
 📍 Belgrade, Serbia · 🎓 Software Engineering student · 💬 English and Russian
 

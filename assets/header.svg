@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="t">
-<title id="t">Vladislav, software developer. Web apps, automation, data and integrations. Scattered pieces line up into a clean spreadsheet.</title>
+<title id="t">Software that saves people time. Web apps, automation, data and integrations. Scattered pieces line up into a clean spreadsheet.</title>
 <style>
 text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
 .c { transform-box: fill-box; transform-origin: center; }
@@ -7,9 +7,9 @@ text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans
 @keyframes tidy { from { transform: var(--m); opacity: .35; } }
 </style>
 <rect width="1200" height="280" rx="16" fill="#0f1722"/>
-<text x="60" y="122" font-size="76" font-weight="700" fill="#f3f6fa">Vladislav</text>
-<text x="63" y="172" font-size="30" font-weight="600" fill="#4c9bf0">Software developer</text>
-<text x="63" y="212" font-size="25" fill="#a9b6c6">Web apps, automation, data and integrations</text>
+<text x="60" y="108" font-size="56" font-weight="700" fill="#f3f6fa">Software that</text>
+<text x="60" y="170" font-size="56" font-weight="700" fill="#4c9bf0">saves people time</text>
+<text x="62" y="218" font-size="25" fill="#a9b6c6">Web apps, automation, data and integrations</text>
 <rect x="640" y="36" width="516" height="196" rx="8" fill="#131e2c" stroke="#2b3a50"/>
 <path d="M640 74V44a8 8 0 0 1 8-8H1148a8 8 0 0 1 8 8V74Z" fill="#1c2a3d"/>
 <path d="M640 74H1156" stroke="#2b3a50"/>
