@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Vladislav, software developer. Web apps, automation, data and integrations">
+<picture><img src="assets/header.svg" width="100%" alt="Vladislav, software developer. Web apps, automation, data and integrations"></picture>
 
 I build software that saves people time: web apps, automation, data tools, and integrations that connect your apps. I work mostly with Python and TypeScript, and I pick up new tools when a project needs them.
 
