@@ -2,7 +2,9 @@
 
 I'm a software developer. I take slow, repetitive tasks and turn them into simple tools: collecting data into a clean spreadsheet, connecting two apps, or taking bookings online.
 
-I work mostly with Python and TypeScript, and I pick up new tools when a project needs them. If you have a task like that, tell me about it on Upwork.
+I use Python for data and automation, TypeScript and Node.js for bots, and JavaScript, React and Next.js for websites. SQLite stores the data, and I pick up new tools when a project needs them.
+
+Have a task that takes too much time? Tell me about it on Upwork.
 
 📍 Belgrade, Serbia · 🎓 Software Engineering student · 💬 English and Russian
 
