@@ -12,7 +12,7 @@ Have a task that takes too much time? Tell me about it on Upwork.
 
 ## Things I've built
 
-- **[Business Finder](https://github.com/vladlox-creator/business-finder)** `Python` `SQLite`<br>Type a city and a kind of business, get a clean Excel list with phones, websites and public emails, checked against each business's own website. [See an example report](https://vladlox-creator.github.io/business-finder/)
+- **[Business Finder](https://github.com/vladlox-creator/business-finder)** `Python` `Flask` `SQLite`<br>A web app that finds the businesses in a city and shows which ones need a better website, and why. With a map, notes and an Excel list of phones and public emails. [Try the demo](https://vladlox-creator.github.io/business-finder/demo/) · [See an example report](https://vladlox-creator.github.io/business-finder/)
 - **[Job Scraper](https://github.com/vladlox-creator/job-scraper)** `Python` `SQLite`<br>Collects IT jobs from five sites into one Excel file and a searchable report. [See an example report](https://vladlox-creator.github.io/job-scraper/)
 - **[Gitbot](https://github.com/vladlox-creator/gitbot)** `TypeScript` `Node.js`<br>Posts every GitHub change to Discord and keeps a searchable history. My team uses a version of it every day
 - **[Rotabee](https://github.com/vladlox-creator/rotabee)** `Next.js` `TypeScript`<br>Plans staff shifts and warns about overtime and gaps. [Try it](https://rotabee.vis-gemina.com/try)
