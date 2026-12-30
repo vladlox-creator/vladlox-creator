@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="t">
-<title id="t">Vladislav, software developer. Web apps, automation, data and integrations. Scattered pieces line up into a clean table.</title>
+<title id="t">Vladislav, software developer. Web apps, automation, data and integrations. Scattered pieces line up into a clean spreadsheet.</title>
 <style>
 text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
 .c { transform-box: fill-box; transform-origin: center; }
@@ -10,11 +10,28 @@ text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans
 <text x="60" y="122" font-size="76" font-weight="700" fill="#f3f6fa">Vladislav</text>
 <text x="63" y="172" font-size="30" font-weight="600" fill="#4c9bf0">Software developer</text>
 <text x="63" y="212" font-size="25" fill="#a9b6c6">Web apps, automation, data and integrations</text>
-<path d="M690 75H1140" stroke="#1f2a3a"/><path d="M690 101H1140" stroke="#1f2a3a"/><path d="M690 127H1140" stroke="#1f2a3a"/><path d="M690 153H1140" stroke="#1f2a3a"/><path d="M690 179H1140" stroke="#1f2a3a"/><path d="M690 205H1140" stroke="#1f2a3a"/>
-<rect class="c" style="--m:translate(-78px,-52px) rotate(31deg);animation-delay:0.00s" x="690" y="58" width="130" height="7" rx="3" fill="#8b98a9"/>
-<rect class="c" style="--m:translate(6px,-78px) rotate(-52deg);animation-delay:0.04s" x="840" y="58" width="90" height="7" rx="3" fill="#8b98a9"/>
-<rect class="c" style="--m:translate(50px,47px) rotate(-46deg);animation-delay:0.08s" x="950" y="58" width="70" height="7" rx="3" fill="#8b98a9"/>
-<rect class="c" style="--m:translate(-67px,59px) rotate(-56deg);animation-delay:0.12s" x="1040" y="58" width="100" height="7" rx="3" fill="#8b98a9"/>
+<rect x="640" y="36" width="516" height="196" rx="8" fill="#131e2c" stroke="#2b3a50"/>
+<path d="M640 74V44a8 8 0 0 1 8-8H1148a8 8 0 0 1 8 8V74Z" fill="#1c2a3d"/>
+<path d="M640 74H1156" stroke="#2b3a50"/>
+<path d="M640 101H1156" stroke="#2b3a50"/>
+<path d="M640 127H1156" stroke="#2b3a50"/>
+<path d="M640 153H1156" stroke="#2b3a50"/>
+<path d="M640 179H1156" stroke="#2b3a50"/>
+<path d="M640 205H1156" stroke="#2b3a50"/>
+<path d="M676 36V232" stroke="#2b3a50"/>
+<path d="M828 36V232" stroke="#2b3a50"/>
+<path d="M938 36V232" stroke="#2b3a50"/>
+<path d="M1028 36V232" stroke="#2b3a50"/>
+<text x="690" y="62" font-size="20" font-weight="600" fill="#dbe4ee">Name</text>
+<text x="840" y="62" font-size="20" font-weight="600" fill="#dbe4ee">Phone</text>
+<text x="950" y="62" font-size="20" font-weight="600" fill="#dbe4ee">City</text>
+<text x="1040" y="62" font-size="20" font-weight="600" fill="#dbe4ee">Email</text>
+<text x="658" y="94" font-size="16" text-anchor="middle" fill="#7f8da0">1</text>
+<text x="658" y="120" font-size="16" text-anchor="middle" fill="#7f8da0">2</text>
+<text x="658" y="146" font-size="16" text-anchor="middle" fill="#7f8da0">3</text>
+<text x="658" y="172" font-size="16" text-anchor="middle" fill="#7f8da0">4</text>
+<text x="658" y="198" font-size="16" text-anchor="middle" fill="#7f8da0">5</text>
+<text x="658" y="224" font-size="16" text-anchor="middle" fill="#7f8da0">6</text>
 <rect class="c" style="--m:translate(-106px,-81px) rotate(-48deg);animation-delay:0.16s" x="690" y="84" width="124" height="9" rx="3" fill="#334155"/>
 <rect class="c" style="--m:translate(-137px,51px) rotate(38deg);animation-delay:0.20s" x="840" y="84" width="65" height="9" rx="3" fill="#4c9bf0"/>
 <rect class="c" style="--m:translate(-16px,-59px) rotate(-13deg);animation-delay:0.24s" x="950" y="84" width="37" height="9" rx="3" fill="#334155"/>
