@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="t">
+<title id="t">Vladislav. Scrapers, bots and websites. Scattered pieces line up into a clean table.</title>
+<style>
+text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+.c { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) { .c { animation: tidy 1.4s cubic-bezier(.2,.8,.2,1) backwards; } }
+@keyframes tidy { from { transform: var(--m); opacity: .35; } }
+</style>
+<rect width="1200" height="280" rx="16" fill="#0f1722"/>
+<text x="60" y="140" font-size="76" font-weight="700" fill="#f3f6fa">Vladislav</text>
+<text x="63" y="188" font-size="27" fill="#a9b6c6">Scrapers, bots and websites</text>
+<path d="M690 75H1140" stroke="#1f2a3a"/><path d="M690 101H1140" stroke="#1f2a3a"/><path d="M690 127H1140" stroke="#1f2a3a"/><path d="M690 153H1140" stroke="#1f2a3a"/><path d="M690 179H1140" stroke="#1f2a3a"/><path d="M690 205H1140" stroke="#1f2a3a"/>
+<rect class="c" style="--m:translate(-78px,-52px) rotate(31deg);animation-delay:0.00s" x="690" y="58" width="130" height="7" rx="3" fill="#8b98a9"/>
+<rect class="c" style="--m:translate(6px,-78px) rotate(-52deg);animation-delay:0.04s" x="840" y="58" width="90" height="7" rx="3" fill="#8b98a9"/>
+<rect class="c" style="--m:translate(50px,47px) rotate(-46deg);animation-delay:0.08s" x="950" y="58" width="70" height="7" rx="3" fill="#8b98a9"/>
+<rect class="c" style="--m:translate(-67px,59px) rotate(-56deg);animation-delay:0.12s" x="1040" y="58" width="100" height="7" rx="3" fill="#8b98a9"/>
+<rect class="c" style="--m:translate(-106px,-81px) rotate(-48deg);animation-delay:0.16s" x="690" y="84" width="124" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-137px,51px) rotate(38deg);animation-delay:0.20s" x="840" y="84" width="65" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-16px,-59px) rotate(-13deg);animation-delay:0.24s" x="950" y="84" width="37" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-145px,57px) rotate(31deg);animation-delay:0.28s" x="1040" y="84" width="82" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-104px,-79px) rotate(-36deg);animation-delay:0.32s" x="690" y="110" width="68" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-130px,56px) rotate(8deg);animation-delay:0.36s" x="840" y="110" width="58" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(14px,-44px) rotate(-44deg);animation-delay:0.40s" x="950" y="110" width="55" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-65px,-66px) rotate(70deg);animation-delay:0.44s" x="1040" y="110" width="79" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-16px,-75px) rotate(-18deg);animation-delay:0.48s" x="690" y="136" width="111" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(38px,-10px) rotate(49deg);animation-delay:0.52s" x="840" y="136" width="67" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-44px,2px) rotate(6deg);animation-delay:0.56s" x="950" y="136" width="55" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(39px,-28px) rotate(-50deg);animation-delay:0.60s" x="1040" y="136" width="62" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-26px,36px) rotate(17deg);animation-delay:0.64s" x="690" y="162" width="102" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-142px,-60px) rotate(61deg);animation-delay:0.68s" x="840" y="162" width="78" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(33px,-3px) rotate(-32deg);animation-delay:0.72s" x="950" y="162" width="50" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(11px,-71px) rotate(10deg);animation-delay:0.76s" x="1040" y="162" width="97" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-71px,62px) rotate(57deg);animation-delay:0.80s" x="690" y="188" width="87" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(55px,-67px) rotate(-1deg);animation-delay:0.84s" x="840" y="188" width="71" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(10px,-74px) rotate(-55deg);animation-delay:0.88s" x="950" y="188" width="52" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-13px,84px) rotate(44deg);animation-delay:0.92s" x="1040" y="188" width="87" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-62px,81px) rotate(18deg);animation-delay:0.96s" x="690" y="214" width="83" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-117px,66px) rotate(-41deg);animation-delay:1.00s" x="840" y="214" width="46" height="9" rx="3" fill="#4c9bf0"/>
+<rect class="c" style="--m:translate(-105px,-17px) rotate(-37deg);animation-delay:1.04s" x="950" y="214" width="52" height="9" rx="3" fill="#334155"/>
+<rect class="c" style="--m:translate(-33px,-70px) rotate(-28deg);animation-delay:1.08s" x="1040" y="214" width="87" height="9" rx="3" fill="#4c9bf0"/>
+</svg>
