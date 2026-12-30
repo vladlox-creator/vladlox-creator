@@ -1,6 +1,8 @@
-<picture><img src="assets/header.svg" width="100%" alt="Software that saves people time. Web apps, automation, data and integrations"></picture>
+<picture><img src="assets/banner.svg" width="100%" alt="Software that saves people time. Web apps, automation, data and integrations"></picture>
 
-I'm a software developer. I work mostly with Python and TypeScript, and I pick up new tools when a project needs them.
+I'm a software developer. I take slow, repetitive tasks and turn them into simple tools: collecting data into a clean spreadsheet, connecting two apps, or taking bookings online.
+
+I work mostly with Python and TypeScript, and I pick up new tools when a project needs them. If you have a task like that, tell me about it on Upwork.
 
 📍 Belgrade, Serbia · 🎓 Software Engineering student · 💬 English and Russian
 
