@@ -16,7 +16,11 @@ Finds the businesses in any city that have no website, or a broken one, and give
 
 ## [Job Scraper](https://github.com/vladlox-creator/job-scraper)
 
-Collects IT jobs from five sites into one Excel file, and reads the skills and salaries from the texts. `Python` `SQLite` · [See an example report](https://vladlox-creator.github.io/job-scraper/)
+Collects IT jobs from five sites into one Excel file, and reads the skills and salaries from the texts. `Python` `SQLite`
+
+<a href="https://vladlox-creator.github.io/job-scraper/"><img src="assets/job-scraper.png" width="100%" alt="A report about 549 IT jobs: the skills employers ask for most, and the median yearly salary by currency"></a>
+
+[See the example report](https://vladlox-creator.github.io/job-scraper/)
 
 More below: a Discord bot for GitHub, a staff planner and a garage website with booking.
 
