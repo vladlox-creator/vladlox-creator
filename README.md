@@ -10,7 +10,7 @@ I'm also a Software Engineering student, and I speak English and Russian.
 
 Finds the businesses in any city that have no website, or a broken one, and gives you their phones and public emails in Excel. `Python` `Flask` `SQLite`
 
-<a href="https://vladlox-creator.github.io/business-finder/demo/"><img src="assets/business-finder.png" width="100%" alt="A map of Bristol with cafes whose website is missing or broken. All businesses are invented"></a>
+<a href="https://vladlox-creator.github.io/business-finder/demo/"><img src="assets/map-of-cafes.jpg" width="100%" alt="A map of Bristol with cafes whose website is missing or broken. All businesses are invented"></a>
 
 [Try the demo](https://vladlox-creator.github.io/business-finder/demo/) (all businesses in it are invented) · [How I tested it](https://github.com/vladlox-creator/business-finder/blob/main/docs/accuracy.md)
 
@@ -18,7 +18,7 @@ Finds the businesses in any city that have no website, or a broken one, and give
 
 Collects IT jobs from five sites into one Excel file, and reads the skills and salaries from the texts. `Python` `SQLite`
 
-<a href="https://vladlox-creator.github.io/job-scraper/"><img src="assets/job-scraper.png" width="100%" alt="A list of 263 Python jobs with the location, the yearly salary, the skills and the date"></a>
+<a href="https://vladlox-creator.github.io/job-scraper/"><img src="assets/python-jobs.png" width="100%" alt="A list of 263 Python jobs with the location, the yearly salary, the skills and the date"></a>
 
 [See the example report](https://vladlox-creator.github.io/job-scraper/)
 
