@@ -2,7 +2,7 @@
 
 I'm a Python developer. I take slow, repetitive tasks and turn them into simple tools: collecting data into a clean spreadsheet, connecting two apps, or taking bookings online.
 
-📍 Belgrade, Serbia · 🎓 Software Engineering student · 💬 English and Russian
+I'm also a Software Engineering student, and I speak English and Russian.
 
 <a href="https://www.upwork.com/freelancers/~01044cc7ad7a47c42c"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"></a>
 
