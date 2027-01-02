@@ -8,11 +8,15 @@ I'm also a Software Engineering student, and I speak English and Russian.
 
 ## [Business Finder](https://github.com/vladlox-creator/business-finder)
 
-Finds the businesses in any city that have no website, or a broken one, and says how sure it is that they are open. With phones and public emails in Excel. `Python` `Flask` `SQLite`
+Finds the businesses in any city that need a website, and shows what each one could improve. With phones and public emails in Excel. Free, for Windows, Mac and Linux. `Python` `Flask` `SQLite`
 
-<a href="https://vladlox-creator.github.io/business-finder/demo/"><img src="assets/map-of-cafes.jpg" width="100%" alt="A map and a list of cafes in Bristol whose website is missing or broken, and that are confirmed open. All businesses are invented"></a>
+**[finder.vis-gemina.com](https://finder.vis-gemina.com/)**
 
-[Try the demo](https://vladlox-creator.github.io/business-finder/demo/) (all businesses in it are invented) · [How I tested it](https://github.com/vladlox-creator/business-finder/blob/main/docs/accuracy.md)
+<a href="https://finder.vis-gemina.com/"><img src="assets/business-finder-website.jpg" width="100%" alt="The website of Business Finder: the headline Find the businesses that need a website, a download button, and an invented town map with pins"></a>
+
+<a href="https://finder.vis-gemina.com/demo/business/cafe/1/"><img src="assets/online-presence.png" width="100%" alt="The page of an invented cafe: weak online presence with 5 of 10 signs, three suggested improvements, and the five steps of a customer"></a>
+
+[Download](https://finder.vis-gemina.com/#get) · [Try the demo](https://finder.vis-gemina.com/demo/) (all businesses in it are invented) · [How I tested it](https://github.com/vladlox-creator/business-finder/blob/main/docs/accuracy.md)
 
 ## [Job Scraper](https://github.com/vladlox-creator/job-scraper)
 
