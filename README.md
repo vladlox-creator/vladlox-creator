@@ -8,7 +8,7 @@ I'm also a Software Engineering student, and I speak English and Russian.
 
 ## [Business Finder](https://github.com/vladlox-creator/business-finder)
 
-Finds the businesses in any city that have no website, or a broken one, and gives you their phones and public emails in Excel. `Python` `Flask` `SQLite`
+Finds the businesses in any city that have no website, or a broken one, and says how sure it is that they are open. With phones and public emails in Excel. `Python` `Flask` `SQLite`
 
 <a href="https://vladlox-creator.github.io/business-finder/demo/"><img src="assets/map-of-cafes.jpg" width="100%" alt="A map of Bristol with cafes whose website is missing or broken. All businesses are invented"></a>
 
